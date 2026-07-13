@@ -3,7 +3,7 @@ package org.example;
 import java.util.Scanner;
 
 public class Ejercicio2 {
-    public static void main(String[] args) {
+    public void ejecutar() {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Ingrese el número del mes (1-12): ");

@@ -2,8 +2,8 @@ package org.example;
 
 import java.util.Scanner;
 
-public class Ejercicio5 {
-    public static void main(String[] args) {
+public class Ejercicio4 {
+    public void ejecutar() {
 
         int num1, num2, num3, num4, num5, num6, num7, num8, num9, num10;
         Scanner sc = new Scanner(System.in);

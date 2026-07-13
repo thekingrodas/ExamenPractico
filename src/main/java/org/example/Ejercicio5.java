@@ -1,9 +1,7 @@
 package org.example;
 
-import java.util.Scanner;
-
 public class Ejercicio5 {
-    public void ejecutar(){
+    public void ejecutar() {
         String[] lenguajes = {"C++", "Java", "Python", "JavaScript"};
 
         for (String lang : lenguajes) {
